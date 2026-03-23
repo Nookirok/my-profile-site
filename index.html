@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김동균 - 프로필</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6366f1',
+            secondary: '#8b5cf6'
+          },
+          fontFamily: {
+            sans: ['Noto Sans KR', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white">
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <div class="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+          KDG
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8">
+          <a href="#about" class="text-gray-700 hover:text-primary transition">소개</a>
+          <a href="#skills" class="text-gray-700 hover:text-primary transition">기술</a>
+          <a href="#portfolio" class="text-gray-700 hover:text-primary transition">포트폴리오</a>
+          <a href="#contact" class="text-gray-700 hover:text-primary transition">연락처</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-toggle" class="md:hidden">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 space-y-2">
+        <a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">소개</a>
+        <a href="#skills" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">기술</a>
+        <a href="#portfolio" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">포트폴리오</a>
+        <a href="#contact" class="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded">연락처</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen bg-gradient-to-br from-indigo-600 via-purple-600 to-indigo-700 flex items-center justify-center text-white pt-16">
+    <div class="text-center px-4">
+      <!-- Avatar -->
+      <div class="w-32 h-32 mx-auto mb-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center backdrop-blur-sm">
+        <span class="text-6xl font-bold">KD</span>
+      </div>
+
+      <!-- Name -->
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">김동균</h1>
+
+      <!-- Typing Animation -->
+      <div class="text-xl md:text-2xl h-8 mb-8">
+        <span id="typing-text">사업가</span><span class="typing-cursor">|</span>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="inline-block mt-8 px-8 py-3 bg-white text-purple-600 font-semibold rounded-lg hover:bg-gray-100 transition">
+        연락하기
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center text-gray-900">소개</h2>
+
+      <div class="mb-12 text-center text-gray-700 max-w-2xl mx-auto">
+        <p class="text-lg leading-relaxed">
+          창의적인 아이디어를 실현하는 것을 좋아합니다.
+          기술과 비즈니스의 교집합에서 가치를 창출하고,
+          사람들의 삶을 더 나은 방향으로 변화시키는 것이 목표입니다.
+        </p>
+      </div>
+
+      <!-- Core Values Cards -->
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+          <div class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mb-4 text-xl">
+            💡
+          </div>
+          <h3 class="text-xl font-bold mb-2 text-gray-900">혁신</h3>
+          <p class="text-gray-600">
+            새로운 문제를 해결하고 더 나은 방법을 찾는 것에 집중합니다.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+          <div class="w-12 h-12 bg-secondary text-white rounded-lg flex items-center justify-center mb-4 text-xl">
+            🤝
+          </div>
+          <h3 class="text-xl font-bold mb-2 text-gray-900">협력</h3>
+          <p class="text-gray-600">
+            팀과 함께 일하며 다양한 의견을 존중하고 최고의 결과를 만듭니다.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+          <div class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mb-4 text-xl">
+            🚀
+          </div>
+          <h3 class="text-xl font-bold mb-2 text-gray-900">성장</h3>
+          <p class="text-gray-600">
+            끊임없이 배우고 성장하며 새로운 도전에 임합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center text-gray-900">기술</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Skill Card 1 -->
+        <div class="bg-gray-50 p-8 rounded-lg">
+          <h3 class="text-xl font-bold mb-4 text-gray-900">HTML5</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 mb-2 overflow-hidden">
+            <div class="skill-bar bg-primary h-full rounded-full" style="--skill-level: 90%;"></div>
+          </div>
+          <p class="text-gray-600 text-sm">90%</p>
+        </div>
+
+        <!-- Skill Card 2 -->
+        <div class="bg-gray-50 p-8 rounded-lg">
+          <h3 class="text-xl font-bold mb-4 text-gray-900">CSS3</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 mb-2 overflow-hidden">
+            <div class="skill-bar bg-secondary h-full rounded-full" style="--skill-level: 85%;"></div>
+          </div>
+          <p class="text-gray-600 text-sm">85%</p>
+        </div>
+
+        <!-- Skill Card 3 -->
+        <div class="bg-gray-50 p-8 rounded-lg">
+          <h3 class="text-xl font-bold mb-4 text-gray-900">JavaScript</h3>
+          <div class="w-full bg-gray-200 rounded-full h-3 mb-2 overflow-hidden">
+            <div class="skill-bar bg-primary h-full rounded-full" style="--skill-level: 80%;"></div>
+          </div>
+          <p class="text-gray-600 text-sm">80%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="py-20 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center text-gray-900">포트폴리오</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Portfolio Card 1 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+          <div class="h-48 bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+            <span class="text-white text-4xl">📱</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-900">프로젝트 1</h3>
+            <p class="text-gray-600 mb-4">향후 업데이트 예정입니다.</p>
+            <a href="#" class="text-primary hover:text-secondary transition">자세히 보기</a>
+          </div>
+        </div>
+
+        <!-- Portfolio Card 2 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+          <div class="h-48 bg-gradient-to-br from-secondary to-primary flex items-center justify-center">
+            <span class="text-white text-4xl">🌐</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-900">프로젝트 2</h3>
+            <p class="text-gray-600 mb-4">향후 업데이트 예정입니다.</p>
+            <a href="#" class="text-primary hover:text-secondary transition">자세히 보기</a>
+          </div>
+        </div>
+
+        <!-- Portfolio Card 3 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+          <div class="h-48 bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+            <span class="text-white text-4xl">⚙️</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-900">프로젝트 3</h3>
+            <p class="text-gray-600 mb-4">향후 업데이트 예정입니다.</p>
+            <a href="#" class="text-primary hover:text-secondary transition">자세히 보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-4 bg-white">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-8 text-gray-900">연락하기</h2>
+
+      <p class="text-lg text-gray-600 mb-12">
+        새로운 기회와 협력에 항상 열려 있습니다.
+      </p>
+
+      <a href="mailto:your.email@example.com" class="inline-block px-8 py-4 bg-primary text-white font-semibold rounded-lg hover:bg-secondary transition">
+        이메일 보내기
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-8 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+      <p>&copy; <span id="year"></span> 김동균. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
